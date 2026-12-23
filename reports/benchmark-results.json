@@ -1,0 +1,428 @@
+{
+  "dataset": "synthetic machine incidents",
+  "runs": [
+    {
+      "seed": 20,
+      "budget": 4,
+      "strategy": "adaptive",
+      "coverage_pct": 36.0,
+      "correct_all_pct": 28.0,
+      "accuracy_accepted_pct": 77.78,
+      "mean_cost": 3.64,
+      "wrong_all_pct": 8.0,
+      "multiclass_brier": 0.44671
+    },
+    {
+      "seed": 20,
+      "budget": 4,
+      "strategy": "random",
+      "coverage_pct": 7.0,
+      "correct_all_pct": 6.0,
+      "accuracy_accepted_pct": 85.71,
+      "mean_cost": 3.89,
+      "wrong_all_pct": 1.0,
+      "multiclass_brier": 0.59784
+    },
+    {
+      "seed": 20,
+      "budget": 4,
+      "strategy": "fixed",
+      "coverage_pct": 9.0,
+      "correct_all_pct": 8.0,
+      "accuracy_accepted_pct": 88.89,
+      "mean_cost": 4.0,
+      "wrong_all_pct": 1.0,
+      "multiclass_brier": 0.49436
+    },
+    {
+      "seed": 20,
+      "budget": 4,
+      "strategy": "all",
+      "coverage_pct": 66.0,
+      "correct_all_pct": 64.0,
+      "accuracy_accepted_pct": 96.97,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.19441
+    },
+    {
+      "seed": 20,
+      "budget": 8,
+      "strategy": "adaptive",
+      "coverage_pct": 61.0,
+      "correct_all_pct": 51.0,
+      "accuracy_accepted_pct": 83.61,
+      "mean_cost": 5.27,
+      "wrong_all_pct": 10.0,
+      "multiclass_brier": 0.31768
+    },
+    {
+      "seed": 20,
+      "budget": 8,
+      "strategy": "random",
+      "coverage_pct": 29.0,
+      "correct_all_pct": 23.0,
+      "accuracy_accepted_pct": 79.31,
+      "mean_cost": 7.66,
+      "wrong_all_pct": 6.0,
+      "multiclass_brier": 0.40907
+    },
+    {
+      "seed": 20,
+      "budget": 8,
+      "strategy": "fixed",
+      "coverage_pct": 28.0,
+      "correct_all_pct": 23.0,
+      "accuracy_accepted_pct": 82.14,
+      "mean_cost": 7.83,
+      "wrong_all_pct": 5.0,
+      "multiclass_brier": 0.35877
+    },
+    {
+      "seed": 20,
+      "budget": 8,
+      "strategy": "all",
+      "coverage_pct": 66.0,
+      "correct_all_pct": 64.0,
+      "accuracy_accepted_pct": 96.97,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.19441
+    },
+    {
+      "seed": 20,
+      "budget": 12,
+      "strategy": "adaptive",
+      "coverage_pct": 86.0,
+      "correct_all_pct": 75.0,
+      "accuracy_accepted_pct": 87.21,
+      "mean_cost": 6.75,
+      "wrong_all_pct": 11.0,
+      "multiclass_brier": 0.27322
+    },
+    {
+      "seed": 20,
+      "budget": 12,
+      "strategy": "random",
+      "coverage_pct": 56.0,
+      "correct_all_pct": 49.0,
+      "accuracy_accepted_pct": 87.5,
+      "mean_cost": 10.34,
+      "wrong_all_pct": 7.0,
+      "multiclass_brier": 0.32839
+    },
+    {
+      "seed": 20,
+      "budget": 12,
+      "strategy": "fixed",
+      "coverage_pct": 65.0,
+      "correct_all_pct": 58.0,
+      "accuracy_accepted_pct": 89.23,
+      "mean_cost": 9.95,
+      "wrong_all_pct": 7.0,
+      "multiclass_brier": 0.25477
+    },
+    {
+      "seed": 20,
+      "budget": 12,
+      "strategy": "all",
+      "coverage_pct": 66.0,
+      "correct_all_pct": 64.0,
+      "accuracy_accepted_pct": 96.97,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.19441
+    },
+    {
+      "seed": 45,
+      "budget": 4,
+      "strategy": "adaptive",
+      "coverage_pct": 19.0,
+      "correct_all_pct": 16.0,
+      "accuracy_accepted_pct": 84.21,
+      "mean_cost": 3.81,
+      "wrong_all_pct": 3.0,
+      "multiclass_brier": 0.49535
+    },
+    {
+      "seed": 45,
+      "budget": 4,
+      "strategy": "random",
+      "coverage_pct": 6.0,
+      "correct_all_pct": 6.0,
+      "accuracy_accepted_pct": 100.0,
+      "mean_cost": 3.96,
+      "wrong_all_pct": 0.0,
+      "multiclass_brier": 0.49922
+    },
+    {
+      "seed": 45,
+      "budget": 4,
+      "strategy": "fixed",
+      "coverage_pct": 6.0,
+      "correct_all_pct": 6.0,
+      "accuracy_accepted_pct": 100.0,
+      "mean_cost": 4.0,
+      "wrong_all_pct": 0.0,
+      "multiclass_brier": 0.44748
+    },
+    {
+      "seed": 45,
+      "budget": 4,
+      "strategy": "all",
+      "coverage_pct": 69.0,
+      "correct_all_pct": 66.0,
+      "accuracy_accepted_pct": 95.65,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 3.0,
+      "multiclass_brier": 0.22283
+    },
+    {
+      "seed": 45,
+      "budget": 8,
+      "strategy": "adaptive",
+      "coverage_pct": 41.0,
+      "correct_all_pct": 37.0,
+      "accuracy_accepted_pct": 90.24,
+      "mean_cost": 5.73,
+      "wrong_all_pct": 4.0,
+      "multiclass_brier": 0.33168
+    },
+    {
+      "seed": 45,
+      "budget": 8,
+      "strategy": "random",
+      "coverage_pct": 22.0,
+      "correct_all_pct": 17.0,
+      "accuracy_accepted_pct": 77.27,
+      "mean_cost": 7.74,
+      "wrong_all_pct": 5.0,
+      "multiclass_brier": 0.56441
+    },
+    {
+      "seed": 45,
+      "budget": 8,
+      "strategy": "fixed",
+      "coverage_pct": 28.0,
+      "correct_all_pct": 27.0,
+      "accuracy_accepted_pct": 96.43,
+      "mean_cost": 7.89,
+      "wrong_all_pct": 1.0,
+      "multiclass_brier": 0.31675
+    },
+    {
+      "seed": 45,
+      "budget": 8,
+      "strategy": "all",
+      "coverage_pct": 69.0,
+      "correct_all_pct": 66.0,
+      "accuracy_accepted_pct": 95.65,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 3.0,
+      "multiclass_brier": 0.22283
+    },
+    {
+      "seed": 45,
+      "budget": 12,
+      "strategy": "adaptive",
+      "coverage_pct": 79.0,
+      "correct_all_pct": 71.0,
+      "accuracy_accepted_pct": 89.87,
+      "mean_cost": 8.07,
+      "wrong_all_pct": 8.0,
+      "multiclass_brier": 0.2748
+    },
+    {
+      "seed": 45,
+      "budget": 12,
+      "strategy": "random",
+      "coverage_pct": 47.0,
+      "correct_all_pct": 41.0,
+      "accuracy_accepted_pct": 87.23,
+      "mean_cost": 10.61,
+      "wrong_all_pct": 6.0,
+      "multiclass_brier": 0.3644
+    },
+    {
+      "seed": 45,
+      "budget": 12,
+      "strategy": "fixed",
+      "coverage_pct": 60.0,
+      "correct_all_pct": 58.0,
+      "accuracy_accepted_pct": 96.67,
+      "mean_cost": 10.28,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.25068
+    },
+    {
+      "seed": 45,
+      "budget": 12,
+      "strategy": "all",
+      "coverage_pct": 69.0,
+      "correct_all_pct": 66.0,
+      "accuracy_accepted_pct": 95.65,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 3.0,
+      "multiclass_brier": 0.22283
+    },
+    {
+      "seed": 87,
+      "budget": 4,
+      "strategy": "adaptive",
+      "coverage_pct": 26.0,
+      "correct_all_pct": 25.0,
+      "accuracy_accepted_pct": 96.15,
+      "mean_cost": 3.74,
+      "wrong_all_pct": 1.0,
+      "multiclass_brier": 0.38117
+    },
+    {
+      "seed": 87,
+      "budget": 4,
+      "strategy": "random",
+      "coverage_pct": 5.0,
+      "correct_all_pct": 5.0,
+      "accuracy_accepted_pct": 100.0,
+      "mean_cost": 3.98,
+      "wrong_all_pct": 0.0,
+      "multiclass_brier": 0.51381
+    },
+    {
+      "seed": 87,
+      "budget": 4,
+      "strategy": "fixed",
+      "coverage_pct": 14.0,
+      "correct_all_pct": 12.0,
+      "accuracy_accepted_pct": 85.71,
+      "mean_cost": 4.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.44264
+    },
+    {
+      "seed": 87,
+      "budget": 4,
+      "strategy": "all",
+      "coverage_pct": 76.0,
+      "correct_all_pct": 74.0,
+      "accuracy_accepted_pct": 97.37,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.15087
+    },
+    {
+      "seed": 87,
+      "budget": 8,
+      "strategy": "adaptive",
+      "coverage_pct": 50.0,
+      "correct_all_pct": 48.0,
+      "accuracy_accepted_pct": 96.0,
+      "mean_cost": 5.7,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.21356
+    },
+    {
+      "seed": 87,
+      "budget": 8,
+      "strategy": "random",
+      "coverage_pct": 21.0,
+      "correct_all_pct": 19.0,
+      "accuracy_accepted_pct": 90.48,
+      "mean_cost": 7.83,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.39184
+    },
+    {
+      "seed": 87,
+      "budget": 8,
+      "strategy": "fixed",
+      "coverage_pct": 26.0,
+      "correct_all_pct": 25.0,
+      "accuracy_accepted_pct": 96.15,
+      "mean_cost": 7.84,
+      "wrong_all_pct": 1.0,
+      "multiclass_brier": 0.27519
+    },
+    {
+      "seed": 87,
+      "budget": 8,
+      "strategy": "all",
+      "coverage_pct": 76.0,
+      "correct_all_pct": 74.0,
+      "accuracy_accepted_pct": 97.37,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.15087
+    },
+    {
+      "seed": 87,
+      "budget": 12,
+      "strategy": "adaptive",
+      "coverage_pct": 80.0,
+      "correct_all_pct": 75.0,
+      "accuracy_accepted_pct": 93.75,
+      "mean_cost": 7.57,
+      "wrong_all_pct": 5.0,
+      "multiclass_brier": 0.16863
+    },
+    {
+      "seed": 87,
+      "budget": 12,
+      "strategy": "random",
+      "coverage_pct": 58.0,
+      "correct_all_pct": 52.0,
+      "accuracy_accepted_pct": 89.66,
+      "mean_cost": 10.52,
+      "wrong_all_pct": 6.0,
+      "multiclass_brier": 0.27975
+    },
+    {
+      "seed": 87,
+      "budget": 12,
+      "strategy": "fixed",
+      "coverage_pct": 71.0,
+      "correct_all_pct": 64.0,
+      "accuracy_accepted_pct": 90.14,
+      "mean_cost": 9.82,
+      "wrong_all_pct": 7.0,
+      "multiclass_brier": 0.17043
+    },
+    {
+      "seed": 87,
+      "budget": 12,
+      "strategy": "all",
+      "coverage_pct": 76.0,
+      "correct_all_pct": 74.0,
+      "accuracy_accepted_pct": 97.37,
+      "mean_cost": 17.0,
+      "wrong_all_pct": 2.0,
+      "multiclass_brier": 0.15087
+    }
+  ],
+  "summary": [
+    {
+      "strategy": "adaptive",
+      "mean_correct_all_pct": 47.333,
+      "mean_cost": 5.587,
+      "mean_brier": 0.3225
+    },
+    {
+      "strategy": "random",
+      "mean_correct_all_pct": 24.222,
+      "mean_cost": 7.392,
+      "mean_brier": 0.4387
+    },
+    {
+      "strategy": "fixed",
+      "mean_correct_all_pct": 31.222,
+      "mean_cost": 7.29,
+      "mean_brier": 0.3346
+    },
+    {
+      "strategy": "all",
+      "mean_correct_all_pct": 68.0,
+      "mean_cost": 17.0,
+      "mean_brier": 0.1894
+    }
+  ],
+  "limitations": "All-features comparator is unconstrained; repeated draws share generating assumptions."
+}

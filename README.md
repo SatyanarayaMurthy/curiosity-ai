@@ -73,3 +73,14 @@ python browser_test.py
 ```
 
 The browser test checks rendering, exports, invalid data, upload, rerun, reset and mobile width. For system Chromium, optionally set CHROMIUM_PATH to its actual executable. CI installs Chromium independently.
+
+## Research evaluation and related work
+
+Run the reproducible CPU benchmark separately from the interactive demo:
+```bash
+python benchmark.py --output benchmark-results.json
+```
+The benchmark compares the method against explicit baselines and retains unsuccessful outcomes. The generated report is an experiment artifact, not a scientific publication or proof of novelty. See `benchmark.py` for seeds, protocol and caveats.
+
+Relevant prior work: Shim, Hwang & Yang, Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding (2018), https://papers.nips.cc/paper_files/paper/2018/hash/e5841df2166dd424a57127423d276bbe-Abstract.html. This prototype differs in implementation scope; it does not reproduce or claim to outperform that paper's results.
+See the measured example output in [reports/benchmark-results.json](reports/benchmark-results.json).
